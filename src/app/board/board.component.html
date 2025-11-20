@@ -1,0 +1,9 @@
+<h1>Player: {{ player }} </h1>
+
+<button (click)="newGame()">Start New Game</button>
+
+<h2 *ngIf="winner">Winner is: {{ winner }} </h2>
+
+<main>
+    <app-square *ngFor="let square of squares; let i = index" (click)="makeMove(i)" [value]="square"></app-square>
+</main>
